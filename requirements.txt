@@ -4,4 +4,4 @@ pylint==4.0.5
 flake8==7.3.0
 pytest==9.0.3
 httpx==0.28.1
-twine==6.2.0
+twine==7.0.0
