@@ -10,16 +10,16 @@ readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.13.13,<3.14.0"
 dependencies = [
-    "fastapi==0.136.3",
-    "uvicorn==0.48.0",
+    "fastapi==0.168.0",
+    "uvicorn==0.57.0",
 ]
 
 [project.optional-dependencies]
 test = [
-    "pytest==9.0.3",
-    "httpx==0.28.1",
-    "flake8==7.3.0",
-    "pylint==4.0.5",
+    "pytest==9.2.0",
+    "httpx==0.29.0",
+    "flake8==7.5.0",
+    "pylint==4.2.0",
 ]
 dev = [
     "twine==6.2.0",
